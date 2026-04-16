@@ -1,5 +1,6 @@
 This is a WhatsApp Desktop for Windows Parser!
 It preferably uses as input the databases deciphered by the tool ZapixDesk.
+Only works with UWP version; WebView2 version, i didn't receive yet!
 
 Command line: python WhatsAppDesktopParser.py -i D:\m123-26\messages.dec.db .
 
